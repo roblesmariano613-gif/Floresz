@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>CodePen - A Pen by Laura Alejandra Hernandez Acosta _</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Floral Essence</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Animate.css -->
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <style>
+    body{
+      background-color:#fff7f9;
+      font-family: Arial, sans-serif;
+    }
+
+    nav{
+      background-color:#ff85a2;
+    }
+
+    nav a{
+      color:white !important;
+      font-weight:bold;
+    }
+
+    .hero{
+      background-image:url('https://images.unsplash.com/photo-1525310072745-f49212b5ac6d');
+      background-size:cover;
+      background-position:center;
+      height:90vh;
+      color:white;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+    }
+
+    .overlay{
+      background-color:rgba(0,0,0,0.4);
+      padding:40px;
+      border-radius:20px;
+    }
+
+    .card{
+      border:none;
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:scale(1.05);
+    }
+
+    footer{
+      background-color:#ff85a2;
+      color:white;
+      padding:20px;
+      text-align:center;
+      margin-top:40px;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Menú -->
+<nav class="navbar navbar-expand-lg navbar-dark">
+  <div class="container">
+    <a class="navbar-brand" href="#">Floral Essence</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="index.html">Inicio</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="arreglos.html">Arreglos</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="galeria.html">Galería</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Portada -->
+<section class="hero">
+  <div class="overlay animate__animated animate__fadeInDown">
+    <h1 class="display-3">Floral Essence</h1>
+    <p class="fs-4">Flores y arreglos florales para cada ocasión</p>
+
+    <hr>
+
+    <h4>Laura Alejandra Hernández Acosta</h4>
+    <p>4to semestre | Grupo 45BS</p>
+    <p>Tecnología de la Información 2</p>
+  </div>
+</section>
+
+<!-- Información -->
+<div class="container mt-5">
+
+  <div class="text-center mb-5" data-aos="fade-up">
+    <h2>Sobre Nosotros</h2>
+    <p>
+      Nos especializamos en crear arreglos florales elegantes y personalizados
+      para cumpleaños, bodas, aniversarios y eventos especiales.
+    </p>
+  </div>
+
+  <div class="row">
+
+    <div class="col-md-4 mb-4" data-aos="zoom-in">
+      <div class="card shadow">
+        <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946"
+        class="card-img-top">
+
+        <div class="card-body">
+          <h5 class="card-title">Ramos Elegantes</h5>
+          <p class="card-text">
+            Diseños modernos y delicados con flores frescas.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-4" data-aos="zoom-in">
+      <div class="card shadow">
+        <img src="https://images.unsplash.com/photo-1519378058457-4c29a0a2efac"
+        class="card-img-top">
+
+        <div class="card-body">
+          <h5 class="card-title">Decoraciones</h5>
+          <p class="card-text">
+            Ambientaciones florales para eventos especiales.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-4" data-aos="zoom-in">
+      <div class="card shadow">
+        <img src="https://images.unsplash.com/photo-1468327768560-75b778cbb551"
+        class="card-img-top">
+
+        <div class="card-body">
+          <h5 class="card-title">Flores Naturales</h5>
+          <p class="card-text">
+            Flores frescas con aromas y colores únicos.
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer>
+  Página creada por Laura Alejandra Hernández Acosta
+</footer>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script>
+  AOS.init();
+</script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Arreglos Florales</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+body{
+background:#fff7f9;
+font-family:Arial;
+}
+
+nav{
+background:#ff85a2;
+}
+
+nav a{
+color:white !important;
+font-weight:bold;
+}
+
+.titulo{
+text-align:center;
+margin-top:40px;
+margin-bottom:40px;
+}
+
+.card:hover{
+transform:translateY(-10px);
+transition:0.3s;
+}
+
+footer{
+background:#ff85a2;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+</style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark">
+<div class="container">
+<a class="navbar-brand" href="#">Floral Essence</a>
+
+<div>
+<ul class="navbar-nav d-flex flex-row gap-3">
+<li class="nav-item">
+<a class="nav-link" href="index.html">Inicio</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="arreglos.html">Arreglos</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="galeria.html">Galería</a>
+</li>
+</ul>
+</div>
+</div>
+</nav>
+
+<div class="container">
+
+<div class="titulo">
+<h1>Arreglos Florales</h1>
+<p>Conoce algunos de nuestros diseños más populares.</p>
+</div>
+
+<div class="row">
+
+<div class="col-md-4 mb-4">
+<div class="card shadow">
+<img src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9"
+class="card-img-top">
+
+<div class="card-body">
+<h5>Ramo Romántico</h5>
+<p>Ideal para aniversarios y fechas especiales.</p>
+</div>
+</div>
+</div>
+
+<div class="col-md-4 mb-4">
+<div class="card shadow">
+<img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6"
+class="card-img-top">
+
+<div class="card-body">
+<h5>Flores Premium</h5>
+<p>Diseños exclusivos con flores elegantes.</p>
+</div>
+</div>
+</div>
+
+<div class="col-md-4 mb-4">
+<div class="card shadow">
+<img src="https://images.unsplash.com/photo-1455656678494-4d1b5f3e7ad1"
+class="card-img-top">
+
+<div class="card-body">
+<h5>Decoración Floral</h5>
+<p>Perfecta para fiestas y eventos importantes.</p>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+
+<footer>
+Floral Essence © 2026
+</footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Galería Floral</title>
+
+<link rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#fff7f9;
+}
+
+header{
+background:#ff85a2;
+padding:20px;
+text-align:center;
+color:white;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+h1{
+text-align:center;
+margin-top:30px;
+}
+
+.swiper{
+width:80%;
+height:500px;
+margin-top:40px;
+}
+
+.swiper-slide img{
+width:100%;
+height:100%;
+object-fit:cover;
+border-radius:20px;
+}
+
+footer{
+background:#ff85a2;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+</style>
+</head>
+<body>
+
+<header>
+
+<nav>
+<a href="index.html">Inicio</a>
+<a href="arreglos.html">Arreglos</a>
+<a href="galeria.html">Galería</a>
+</nav>
+
+</header>
+
+<h1>Galería Floral</h1>
+
+<!-- Swiper -->
+<div class="swiper mySwiper">
+
+<div class="swiper-wrapper">
+
+<div class="swiper-slide">
+<img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946">
+</div>
+
+<div class="swiper-slide">
+<img src="https://images.unsplash.com/photo-1468327768560-75b778cbb551">
+</div>
+
+<div class="swiper-slide">
+<img src="https://images.unsplash.com/photo-1519378058457-4c29a0a2efac">
+</div>
+
+</div>
+
+<div class="swiper-button-next"></div>
+<div class="swiper-button-prev"></div>
+
+</div>
+
+<footer>
+Galería de flores y arreglos florales
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<script>
+
+var swiper = new Swiper(".mySwiper", {
+navigation: {
+nextEl: ".swiper-button-next",
+prevEl: ".swiper-button-prev",
+},
+loop:true,
+});
+
+</script>
+
+</body>
+</html>
+<div class="container text-center mt-5">
+
+  <h2 class="mb-4">Interacciones Florales</h2>
+
+  <!-- BOTÓN 1 -->
+  <button class="btn btn-success m-2" onclick="mostrarMensaje()">
+    Ver mensaje floral
+  </button>
+
+  <!-- BOTÓN 2 -->
+  <button class="btn btn-danger m-2" onclick="cambiarColor()">
+    Cambiar color del fondo
+  </button>
+
+  <!-- BOTÓN 3 -->
+  <button class="btn btn-warning m-2" onclick="mostrarFlor()">
+    Mostrar flor sorpresa
+  </button>
+
+  <div id="mensaje" class="mt-4 fs-4"></div>
+
+  <img
+    id="flor"
+    src="https://images.unsplash.com/photo-1490750967868-88aa4486c946"
+    width="300"
+    style="display:none; border-radius:20px; margin-top:20px;"
+  >
+
+</div>
+
+<script>
+
+function mostrarMensaje(){
+  document.getElementById("mensaje").innerHTML =
+  "Las flores transmiten amor, alegría y elegancia 🌸";
+}
+
+function cambiarColor(){
+  document.body.style.backgroundColor = "#ffe4ec";
+}
+
+function mostrarFlor(){
+
+  let imagen = document.getElementById("flor");
+
+  if(imagen.style.display === "none"){
+    imagen.style.display = "block";
+  }else{
+    imagen.style.display = "none";
+  }
+
+}
+
+</script>
+    
+  </body>
+  
+</html>
